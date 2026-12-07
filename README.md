@@ -2,12 +2,14 @@
 
 # SKY Workbench 官方网站与文档中心
 
+本仓库 `sky-workbench-web` 是 SKY Workbench 的官方网站、使用文档与历史版本资料中心，不托管完整软件源码或 Beta 工作台。软件源码由 `sky-workbench` 维护；独立的 `sky-workbench-beta` 仓库将用于 5.0 Beta 的公开测试，当前尚未上线。
+
 SKY Workbench 4.0 源码现已公开。4.0 支持科研总控、动态专家协作、受控执行和三维 Heat 证据查看。Windows 安装包仅供内部部署和验收。
 
-- [官方网站](https://lovesky514514-cmd.github.io/scientific-workbench-beta/)
-- [3.1 版本更新与验证记录](https://lovesky514514-cmd.github.io/scientific-workbench-beta/releases/3.1/)
-- [4.0 源码版与实测范围](https://lovesky514514-cmd.github.io/scientific-workbench-beta/releases/4.0/)
-- [使用文档](https://lovesky514514-cmd.github.io/scientific-workbench-beta/docs/) · [知识库](https://lovesky514514-cmd.github.io/scientific-workbench-beta/knowledge-base/)
+- [官方网站](https://lovesky514514-cmd.github.io/sky-workbench-web/)
+- [3.1 版本更新与验证记录](https://lovesky514514-cmd.github.io/sky-workbench-web/releases/3.1/)
+- [4.0 源码版与实测范围](https://lovesky514514-cmd.github.io/sky-workbench-web/releases/4.0/)
+- [使用文档](https://lovesky514514-cmd.github.io/sky-workbench-web/docs/) · [知识库](https://lovesky514514-cmd.github.io/sky-workbench-web/knowledge-base/)
 - [软件源码](https://github.com/lovesky514514-cmd/sky-workbench) · [公开发行记录](https://github.com/lovesky514514-cmd/sky-workbench/releases)
 
 ## 3.1 更新
@@ -56,7 +58,7 @@ This public website repository does **not** grant a general license to copy, mod
 
 <p align="center">
   Made by <strong>SuKoYa</strong> · © 2026<br>
-  <a href="https://lovesky514514-cmd.github.io/scientific-workbench-beta/">Website</a> ·
+  <a href="https://lovesky514514-cmd.github.io/sky-workbench-web/">Website</a> ·
   <a href="https://github.com/lovesky514514-cmd/sky-workbench">Source</a> ·
   <a href="mailto:swbtest001@yeah.net">Contact</a>
 </p>

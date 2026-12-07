@@ -179,3 +179,17 @@ test('Windows 3.1 entry identifies the final installer and its verification file
   assert.match(page('index.html'), /href="\.\/releases\/3\.1\/">查看 3\.1 历史版本/)
   assert.match(page('assets/site.css'), /\.checksum\{[^}]*overflow-wrap:anywhere/)
 })
+
+
+test('renamed official site uses its new Pages address and separates Beta publishing', () => {
+  const base = 'https://lovesky514514-cmd.github.io/sky-workbench-web/'
+  const pages = {'index.html':'', 'docs/index.html':'docs/', 'knowledge-base/index.html':'knowledge-base/', 'releases/3.1/index.html':'releases/3.1/', 'releases/4.0/index.html':'releases/4.0/'}
+  for (const [name, suffix] of Object.entries(pages)) {
+    const html = page(name)
+    assert.ok(html.includes('<link rel="canonical" href="' + base + suffix + '">'))
+    assert.ok(!html.includes('https://lovesky514514-cmd.github.io/scientific-workbench-beta/'))
+  }
+  assert.ok(page('README.md').includes(base))
+  assert.ok(!page('README.md').includes('https://lovesky514514-cmd.github.io/scientific-workbench-beta/'))
+  assert.match(page('index.html'), /5\.0 Beta 正在准备公开测试/)
+})
