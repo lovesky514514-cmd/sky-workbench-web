@@ -1,7 +1,6 @@
 <p align="center"><img src="assets/brand-icon.png" width="96" alt="SKY Workbench logo"></p>
 
-# SKY Workbench 官方网站与文档中心
-
+# <p align="center">SKY Workbench 官方网站与文档中心
 本仓库 `sky-workbench-web` 是 SKY Workbench 的官方网站、使用文档与历史版本资料中心，不托管完整软件源码或 Beta 工作台。软件源码由 `sky-workbench` 维护；独立的 `sky-workbench-beta` 仓库将用于 5.0 Beta 的公开测试，当前尚未上线。
 
 SKY Workbench 4.0 源码现已公开。4.0 支持科研总控、动态专家协作、受控执行和三维 Heat 证据查看。Windows 安装包仅供内部部署和验收。
